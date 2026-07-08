@@ -1,0 +1,63 @@
+/* ============================================================
+   token.css — Design Tokens Neo Cinema
+   Semua variabel warna, font, spacing, efek ada di sini
+   ============================================================ */
+
+/* Import Font Cyberpunk & Readable dari Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&display=swap");
+
+:root {
+  /* ── WARNA BACKGROUND ─────────────────────────────────── */
+  --bg-base:        #06060c;
+  --bg-surface:     #0d0d18;
+  --bg-elevated:    #151525;
+  --bg-card:        #12121f;
+
+  /* ── WARNA NEON UTAMA ─────────────────────────────────── */
+  --neon-primary:   #7b2fff;
+  --neon-secondary: #00d4ff;
+  --neon-glow:      #bf00ff;
+  --neon-success:   #00e87a;
+  --neon-danger:    #ff3358;
+  --neon-warning:   #ffaa00;
+
+  /* ── WARNA TEKS ───────────────────────────────────────── */
+  --text-primary:   #f0f0ff;
+  --text-secondary: #8888aa;
+  --text-muted:     #555570;
+
+  /* ── FONT ─────────────────────────────────────────────── */
+  --font-display:   'Orbitron', sans-serif;
+  --font-body:      'Inter', sans-serif;
+
+  /* ── SPACING ──────────────────────────────────────────── */
+  --space-xs:       4px;
+  --space-sm:       8px;
+  --space-md:       16px;
+  --space-lg:       24px;
+  --space-xl:       40px;
+  --space-2xl:      64px;
+
+  /* ── BORDER RADIUS ────────────────────────────────────── */
+  --radius-sm:      6px;
+  --radius-md:      10px;
+  --radius-lg:      16px;
+  --radius-xl:      24px;
+  --radius-full:    999px;
+
+  /* ── GLASS EFFECT ─────────────────────────────────────── */
+  --glass-bg:       rgba(15, 15, 30, 0.65);
+  --glass-border:   rgba(123, 47, 255, 0.15);
+  --glass-blur:     16px;
+
+  /* ── TRANSISI ─────────────────────────────────────────── */
+  --transition-fast:   0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow:   0.5s ease;
+
+  /* ── SHADOW ───────────────────────────────────────────── */
+  --shadow-neon:     0 0 20px rgba(123, 47, 255, 0.3);
+  --shadow-neon-lg:  0 0 40px rgba(123, 47, 255, 0.4);
+  --shadow-card:     0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-cyan:     0 0 20px rgba(0, 212, 255, 0.3);
+}

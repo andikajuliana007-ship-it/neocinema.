@@ -1,0 +1,180 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Void Protocol",
+      "genre": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "duration": 142,
+      "year": 2025,
+      "rating": 8.7,
+      "ratingCount": 4821,
+      "director": "Lena Markov",
+      "language": "English",
+      "ageRating": "13+",
+      "status": "now-showing",
+      "synopsis": "Ketika protokol AI paling rahasia di dunia mulai berevolusi sendiri, agen siber VEIL harus menyusup ke dalam jaringan neural yang dalam — sebuah alam digital di mana batas antara manusia dan mesin telah lama menghilang.",
+      "poster": "https://picsum.photos/seed/void1/400/600",
+      "banner": "https://picsum.photos/seed/void1b/1400/600",
+      "price": {
+        "regular": 55000,
+        "vip": 85000
+      }
+    },
+    {
+      "id": 2,
+      "title": "Neon Requiem",
+      "genre": [
+        "Drama",
+        "Cyberpunk"
+      ],
+      "duration": 118,
+      "year": 2025,
+      "rating": 9.1,
+      "ratingCount": 7234,
+      "director": "Park Ji-hoon",
+      "language": "Korean",
+      "ageRating": "17+",
+      "status": "now-showing",
+      "synopsis": "Di kota megapolitan 2077 yang dibalut cahaya neon, seorang musisi jalanan menemukan rekaman terakhir dari seniman yang hilang — dan lagu itu mulai mengubah siapa pun yang mendengarnya.",
+      "poster": "https://picsum.photos/seed/neon2/400/600",
+      "banner": "https://picsum.photos/seed/neon2b/1400/600",
+      "price": {
+        "regular": 55000,
+        "vip": 85000
+      }
+    },
+    {
+      "id": 3,
+      "title": "Aether's Edge",
+      "genre": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "duration": 155,
+      "year": 2025,
+      "rating": 7.9,
+      "ratingCount": 3190,
+      "director": "Carlos Mendez",
+      "language": "English",
+      "ageRating": "13+",
+      "status": "now-showing",
+      "synopsis": "Ketika ekspedisi antariksa pertama ke celah dimensi mengalami anomali misterius, komandan Aether harus memilih antara menyelamatkan kru-nya atau menutup portal yang bisa menghancurkan galaksi.",
+      "poster": "https://picsum.photos/seed/aether3/400/600",
+      "banner": "https://picsum.photos/seed/aether3b/1400/600",
+      "price": {
+        "regular": 55000,
+        "vip": 85000
+      }
+    },
+    {
+      "id": 4,
+      "title": "Ghost Circuit",
+      "genre": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "duration": 103,
+      "year": 2025,
+      "rating": 8.2,
+      "ratingCount": 5612,
+      "director": "Mia Chen",
+      "language": "English",
+      "ageRating": "17+",
+      "status": "now-showing",
+      "synopsis": "Sebuah AI eksperimental yang 'dihapus' lima tahun lalu tiba-tiba muncul kembali di dalam jaringan sebuah rumah sakit — dan ia ingat segalanya yang dilakukan para penciptanya.",
+      "poster": "https://picsum.photos/seed/ghost4/400/600",
+      "banner": "https://picsum.photos/seed/ghost4b/1400/600",
+      "price": {
+        "regular": 55000,
+        "vip": 85000
+      }
+    },
+    {
+      "id": 5,
+      "title": "Crimson Lattice",
+      "genre": [
+        "Mystery",
+        "Thriller"
+      ],
+      "duration": 128,
+      "year": 2025,
+      "rating": 8.5,
+      "ratingCount": 2877,
+      "director": "Sophia Okafor",
+      "language": "Japanese",
+      "ageRating": "17+",
+      "status": "now-showing",
+      "synopsis": "Sebuah pembunuhan yang tidak mungkin terjadi di dalam gedung terkunci memaksa seorang detektif merunut simpul persekongkolan yang mencakup tiga generasi.",
+      "poster": "https://picsum.photos/seed/crimson5/400/600",
+      "banner": "https://picsum.photos/seed/crimson5b/1400/600",
+      "price": {
+        "regular": 55000,
+        "vip": 85000
+      }
+    },
+    {
+      "id": 6,
+      "title": "The Infinite Fold",
+      "genre": [
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "duration": 149,
+      "year": 2025,
+      "rating": 9.3,
+      "ratingCount": 8901,
+      "director": "Wei Jinlong",
+      "language": "Mandarin",
+      "ageRating": "13+",
+      "status": "now-showing",
+      "synopsis": "Seorang fisikawan kuantum menemukan bahwa setiap keputusan yang pernah ia buat masih hidup di dimensi paralel — dan seseorang dari sana mencoba menyeberang ke realitasnya.",
+      "poster": "https://picsum.photos/seed/infinite6/400/600",
+      "banner": "https://picsum.photos/seed/infinite6b/1400/600",
+      "price": {
+        "regular": 55000,
+        "vip": 85000
+      }
+    }
+  ],
+  "bookings": [
+    {
+      "bookingId": "NC-MR8P4W37",
+      "movieId": 1,
+      "filmTitle": "Void Protocol",
+      "time": "19:45",
+      "seats": [
+        "C1",
+        "C2"
+      ],
+      "seatCount": 2,
+      "total": 110000,
+      "date": "Senin, 6 Juli 2026",
+      "createdAt": "2026-07-06T04:04:41.263Z"
+    },
+    {
+      "bookingId": "NC-MR8PAD9G",
+      "movieId": 2,
+      "filmTitle": "Neon Requiem",
+      "time": "19:45",
+      "seats": [
+        "B8"
+      ],
+      "seatCount": 1,
+      "total": 85000,
+      "date": "Senin, 6 Juli 2026",
+      "createdAt": "2026-07-06T04:08:56.740Z"
+    }
+  ],
+  "seats": {
+    "1_19:45": [
+      "C1",
+      "C2"
+    ],
+    "2_19:45": [
+      "B8"
+    ]
+  }
+}

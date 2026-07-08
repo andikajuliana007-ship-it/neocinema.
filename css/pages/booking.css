@@ -1,0 +1,306 @@
+/* ============================================================
+   pages/booking.css — Halaman Booking Kursi
+   Cinema screen, seat grid, legend, summary, responsive
+   ============================================================ */
+
+/* ── PAGE LAYOUT ────────────────────────────────────────── */
+.booking-page {
+  padding-top: 100px;
+  min-height: 100vh;
+}
+
+.booking-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 5% 60px;
+}
+
+/* ── BOOKING HEADER ─────────────────────────────────────── */
+.booking-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.booking-header h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.booking-header p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* ── BOOKING LAYOUT ─────────────────────────────────────── */
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* ── CINEMA SCREEN VISUAL ───────────────────────────────── */
+.cinema-screen-wrap {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.cinema-screen-bar {
+  width: 85%;
+  max-width: 500px;
+  height: 6px;
+  background: linear-gradient(90deg, transparent, var(--neon-secondary), var(--neon-primary), var(--neon-secondary), transparent);
+  border-radius: 0 0 50% 50%;
+  margin: 0 auto 8px;
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.4), 0 10px 60px rgba(0, 212, 255, 0.15);
+}
+
+.cinema-screen-label {
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ── LEGEND ─────────────────────────────────────────────── */
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.legend-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.legend-dot.available {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.legend-dot.selected {
+  background: var(--neon-primary);
+  box-shadow: 0 0 10px rgba(123, 47, 255, 0.5);
+}
+
+.legend-dot.taken {
+  background: rgba(255, 51, 88, 0.15);
+  border: 1px solid rgba(255, 51, 88, 0.2);
+}
+
+.legend-dot.vip {
+  background: rgba(255, 170, 0, 0.12);
+  border: 1px solid rgba(255, 170, 0, 0.3);
+}
+
+/* ── SEAT GRID ──────────────────────────────────────────── */
+#seat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.row-label {
+  width: 28px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.aisle {
+  width: 20px;
+}
+
+/* ── INDIVIDUAL SEAT ────────────────────────────────────── */
+.seat {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px 6px 10px 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  position: relative;
+}
+
+.seat:hover:not(.taken) {
+  background: rgba(123, 47, 255, 0.2);
+  border-color: var(--neon-primary);
+  transform: scale(1.12);
+  box-shadow: 0 0 12px rgba(123, 47, 255, 0.3);
+}
+
+.seat.vip {
+  background: rgba(255, 170, 0, 0.08);
+  border-color: rgba(255, 170, 0, 0.25);
+}
+
+.seat.vip:hover:not(.taken) {
+  background: rgba(255, 170, 0, 0.2);
+  border-color: var(--neon-warning);
+  box-shadow: 0 0 12px rgba(255, 170, 0, 0.3);
+}
+
+.seat.selected {
+  background: var(--neon-primary) !important;
+  border-color: var(--neon-primary) !important;
+  box-shadow: 0 0 15px rgba(123, 47, 255, 0.5);
+  transform: scale(1.08);
+}
+
+.seat.selected::after {
+  content: '✓';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.seat.taken {
+  background: rgba(255, 51, 88, 0.1);
+  border-color: rgba(255, 51, 88, 0.15);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.seat.taken::after {
+  content: '×';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  color: var(--neon-danger);
+  opacity: 0.6;
+}
+
+
+/* ── BOOKING SUMMARY SIDEBAR ───────────────────────────── */
+.booking-summary {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  position: sticky;
+  top: 100px;
+}
+
+.booking-summary h3 {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 0.88rem;
+}
+
+.summary-row .label {
+  color: var(--text-secondary);
+}
+
+.summary-row .value {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.summary-row.total {
+  padding-top: 16px;
+  margin-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.summary-row.total .value {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--neon-secondary);
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.selected-seats-display {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--neon-primary);
+  word-break: break-all;
+  line-height: 1.6;
+  min-height: 24px;
+  padding: 8px 0;
+}
+
+.booking-summary .btn-primary {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  font-size: 0.95rem;
+}
+
+
+/* ── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+  .booking-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 520px) {
+  .seat {
+    width: 30px;
+    height: 30px;
+  }
+  .aisle {
+    width: 12px;
+  }
+  .seat-row {
+    gap: 4px;
+  }
+  .row-label {
+    width: 22px;
+    font-size: 0.65rem;
+  }
+}

@@ -1,0 +1,224 @@
+/* ============================================================
+   pages/confirmation.css — Halaman Konfirmasi E-Ticket
+   Receipt card, ticket details, success animation
+   ============================================================ */
+
+/* ── PAGE LAYOUT ────────────────────────────────────────── */
+.confirmation-page {
+  padding-top: 100px;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.confirmation-container {
+  max-width: 520px;
+  width: 100%;
+  padding: 40px 5% 60px;
+}
+
+/* ── SUCCESS HEADER ─────────────────────────────────────── */
+.success-header {
+  text-align: center;
+  margin-bottom: 36px;
+  animation: fadeInUp 0.6s ease;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(0, 232, 122, 0.15), rgba(0, 232, 122, 0.05));
+  border: 2px solid var(--neon-success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 2.2rem;
+  animation: pulseSuccess 2s ease infinite;
+  box-shadow: 0 0 30px rgba(0, 232, 122, 0.2);
+}
+
+@keyframes pulseSuccess {
+  0%, 100% { box-shadow: 0 0 20px rgba(0, 232, 122, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(0, 232, 122, 0.4); }
+}
+
+.success-header h1 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--neon-success);
+  text-shadow: 0 0 15px rgba(0, 232, 122, 0.3);
+  margin-bottom: 8px;
+}
+
+.success-header p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+/* ── E-TICKET CARD ──────────────────────────────────────── */
+.ticket-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  position: relative;
+  animation: fadeInUp 0.6s ease 0.2s both;
+}
+
+.ticket-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--neon-primary), var(--neon-secondary), var(--neon-success));
+}
+
+.ticket-header {
+  padding: 24px 28px 16px;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-header .logo-small {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ticket-header .logo-small span {
+  color: var(--neon-secondary);
+}
+
+.ticket-header .booking-id {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+.ticket-body {
+  padding: 24px 28px;
+}
+
+.ticket-movie-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px rgba(123, 47, 255, 0.2);
+}
+
+.ticket-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.ticket-detail-item {
+  padding: 0;
+}
+
+.ticket-detail-item .td-label {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.ticket-detail-item .td-value {
+  display: block;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.92rem;
+}
+
+.ticket-detail-item.seats .td-value {
+  font-family: var(--font-display);
+  color: var(--neon-primary);
+  font-size: 0.85rem;
+}
+
+.ticket-footer {
+  padding: 20px 28px 24px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-total-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--text-muted);
+}
+
+.ticket-total-value {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--neon-secondary);
+  text-shadow: 0 0 12px rgba(0, 212, 255, 0.4);
+}
+
+/* ── TICKET DASHED CIRCLE CUTOUTS ───────────────────────── */
+.ticket-card .cutout-left,
+.ticket-card .cutout-right {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--bg-base);
+}
+
+.ticket-card .cutout-left {
+  left: -10px;
+}
+
+.ticket-card .cutout-right {
+  right: -10px;
+}
+
+/* Position cutouts at the dashed line borders */
+.ticket-body ~ .cutout-left,
+.ticket-body ~ .cutout-right {
+  bottom: 72px;
+}
+
+/* ── ACTION BUTTONS ─────────────────────────────────────── */
+.confirmation-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+  animation: fadeInUp 0.6s ease 0.4s both;
+}
+
+.confirmation-actions .btn {
+  flex: 1;
+  text-align: center;
+  padding: 14px;
+}
+
+/* ── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 520px) {
+  .ticket-details {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .confirmation-actions {
+    flex-direction: column;
+  }
+}

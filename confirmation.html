@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Konfirmasi pemesanan tiket Neo Cinema. E-ticket digital kamu sudah siap." />
+    <title>Tiket Berhasil | Neo Cinema</title>
+    <link rel="stylesheet" href="css/token.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages/confirmation.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <nav class="navbar" id="main-nav">
+      <a href="index.html" class="logo">NEO<span>CINEMA</span></a>
+      <div class="nav-link">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="movies.html">Sedang Tayang</a></li>
+        </ul>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Beranda</a>
+      <a href="movies.html">Sedang Tayang</a>
+    </div>
+
+    <!-- ═══════════════ CONFIRMATION PAGE ═══════════════ -->
+    <main class="confirmation-page">
+      <div class="confirmation-container">
+
+        <!-- Success Header -->
+        <div class="success-header">
+          <div class="success-icon">✓</div>
+          <h1>Pemesanan Berhasil!</h1>
+          <p>E-ticket kamu sudah siap. Selamat menonton! 🍿</p>
+        </div>
+
+        <!-- E-Ticket Card -->
+        <div class="ticket-card" id="ticket-card">
+          <div class="ticket-header">
+            <div class="logo-small">NEO<span>CINEMA</span></div>
+            <span class="booking-id" id="ticket-booking-id">—</span>
+          </div>
+          <div class="ticket-body">
+            <h2 class="ticket-movie-title" id="ticket-movie-title">—</h2>
+            <div class="ticket-details">
+              <div class="ticket-detail-item">
+                <span class="td-label">Tanggal</span>
+                <span class="td-value" id="ticket-date">—</span>
+              </div>
+              <div class="ticket-detail-item">
+                <span class="td-label">Jam</span>
+                <span class="td-value" id="ticket-time">—</span>
+              </div>
+              <div class="ticket-detail-item seats">
+                <span class="td-label">Kursi</span>
+                <span class="td-value" id="ticket-seats">—</span>
+              </div>
+              <div class="ticket-detail-item">
+                <span class="td-label">Jumlah Tiket</span>
+                <span class="td-value" id="ticket-count">—</span>
+              </div>
+            </div>
+          </div>
+          <div class="cutout-left" style="bottom:72px;"></div>
+          <div class="cutout-right" style="bottom:72px;"></div>
+          <div class="ticket-footer">
+            <span class="ticket-total-label">Total Dibayar</span>
+            <span class="ticket-total-value" id="ticket-total">—</span>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="confirmation-actions">
+          <a href="index.html" class="btn btn-primary">← Kembali ke Beranda</a>
+          <a href="movies.html" class="btn btn-secondary">Pesan Lagi →</a>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- ═══════════════ SCRIPTS ═══════════════ -->
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/pages/confirmation.js"></script>
+  </body>
+</html>

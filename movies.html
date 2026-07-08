@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Daftar film sedang tayang di Neo Cinema. Cari dan filter film berdasarkan genre favorit kamu." />
+    <title>Sedang Tayang | Neo Cinema</title>
+    <link rel="stylesheet" href="css/token.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages/movies.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <nav class="navbar" id="main-nav">
+      <a href="index.html" class="logo">NEO<span>CINEMA</span></a>
+      <div class="nav-link">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="movies.html" class="active">Sedang Tayang</a></li>
+        </ul>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Beranda</a>
+      <a href="movies.html" class="active">Sedang Tayang</a>
+    </div>
+
+    <!-- ═══════════════ PAGE CONTENT ═══════════════ -->
+    <main class="movies-page">
+      <div class="container">
+
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1>🎬 Sedang Tayang</h1>
+          <p>Temukan film favoritmu dan pesan tiket sekarang</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <section class="filter-bar" id="filter-bar">
+          <input type="text" id="search-movie" placeholder="🔍 Cari judul film atau genre..." autocomplete="off" />
+          <select id="genre-filter">
+            <option value="all">Semua Genre</option>
+            <!-- Diisi oleh movies.js -->
+          </select>
+          <span class="result-count" id="result-count"></span>
+        </section>
+
+        <!-- Movie Grid -->
+        <section class="movie-grid" id="movie-list">
+          <!-- Diisi oleh movies.js -->
+        </section>
+
+      </div>
+    </main>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">NEO<span>CINEMA</span></div>
+          <p>Pengalaman menonton film era cyberpunk. Teknologi terdepan, kenyamanan maksimal, cerita tak terlupakan.</p>
+        </div>
+        <div class="footer-links">
+          <h4>NAVIGASI</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="movies.html">Sedang Tayang</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>KONTAK</h4>
+          <ul>
+            <li><a href="#">info@neocinema.id</a></li>
+            <li><a href="#">+62 812 3456 7890</a></li>
+            <li><a href="#">Jakarta, Indonesia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Neo Cinema. All rights reserved.</span>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="YouTube">🎬</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ═══════════════ SCRIPTS ═══════════════ -->
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/pages/movies.js"></script>
+  </body>
+</html>

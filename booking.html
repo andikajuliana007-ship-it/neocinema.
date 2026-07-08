@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pilih kursi dan pesan tiket film di Neo Cinema. Pilihan kursi Regular dan VIP tersedia." />
+    <title>Pilih Kursi | Neo Cinema</title>
+    <link rel="stylesheet" href="css/token.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages/booking.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <nav class="navbar" id="main-nav">
+      <a href="index.html" class="logo">NEO<span>CINEMA</span></a>
+      <div class="nav-link">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="movies.html">Sedang Tayang</a></li>
+        </ul>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Beranda</a>
+      <a href="movies.html">Sedang Tayang</a>
+    </div>
+
+    <!-- ═══════════════ BOOKING PAGE ═══════════════ -->
+    <main class="booking-page">
+      <div class="booking-container">
+
+        <!-- Header -->
+        <div class="booking-header">
+          <h2 id="booking-movie-title">Pilih Kursi Anda</h2>
+          <p id="booking-movie-meta">Layar ada di depan ↓</p>
+        </div>
+
+        <!-- Booking Layout: Seats + Summary -->
+        <div class="booking-layout">
+
+          <!-- Left: Seat Selection -->
+          <div class="seat-selection">
+
+            <!-- Cinema Screen Visual -->
+            <div class="cinema-screen-wrap">
+              <div class="cinema-screen-bar"></div>
+              <span class="cinema-screen-label">Layar Bioskop</span>
+            </div>
+
+            <!-- Legend -->
+            <div class="seat-legend">
+              <div class="legend-item">
+                <div class="legend-dot available"></div>
+                <span>Tersedia</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-dot selected"></div>
+                <span>Dipilih</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-dot taken"></div>
+                <span>Terisi</span>
+              </div>
+              <div class="legend-item">
+                <div class="legend-dot vip"></div>
+                <span>VIP</span>
+              </div>
+            </div>
+
+            <!-- Seat Grid — diisi oleh booking.js -->
+            <div id="seat-grid"></div>
+
+          </div>
+
+          <!-- Right: Booking Summary -->
+          <aside class="booking-summary">
+            <h3>🎟️ Ringkasan Pesanan</h3>
+
+            <div class="summary-row">
+              <span class="label">Film</span>
+              <span class="value" id="summary-film">—</span>
+            </div>
+
+            <div class="summary-row">
+              <span class="label">Kursi Dipilih</span>
+              <span class="value" id="selected-count">0</span>
+            </div>
+
+            <div class="selected-seats-display" id="selected-seats-display">-</div>
+
+            <div class="summary-row total">
+              <span class="label">Total Harga</span>
+              <span class="value" id="total-price">Rp 0</span>
+            </div>
+
+            <button class="btn btn-primary" id="checkout-btn" disabled>
+              Bayar Tiket
+            </button>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">NEO<span>CINEMA</span></div>
+          <p>Pengalaman menonton film era cyberpunk. Teknologi terdepan, kenyamanan maksimal, cerita tak terlupakan.</p>
+        </div>
+        <div class="footer-links">
+          <h4>NAVIGASI</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="movies.html">Sedang Tayang</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>KONTAK</h4>
+          <ul>
+            <li><a href="#">info@neocinema.id</a></li>
+            <li><a href="#">+62 812 3456 7890</a></li>
+            <li><a href="#">Jakarta, Indonesia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Neo Cinema. All rights reserved.</span>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="YouTube">🎬</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ═══════════════ SCRIPTS ═══════════════ -->
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/pages/booking.js"></script>
+  </body>
+</html>

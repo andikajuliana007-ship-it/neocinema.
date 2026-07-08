@@ -1,0 +1,19 @@
+{
+  "name": "neocinema",
+  "version": "1.0.0",
+  "description": "Neo Cinema — Aplikasi tiket bioskop cyberpunk dengan backend Node.js",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "author": "Neo Cinema",
+  "license": "MIT"
+}

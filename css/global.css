@@ -1,0 +1,26 @@
+body {
+    background-color : var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    overflow-x : hidden ;
+}
+
+h1,h2,h3,h4{
+    font-family: var(--font-display);
+    letter-spacing: 1px;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-base);
+
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--neon-primary);
+    border-radius: 4px;
+    
+}

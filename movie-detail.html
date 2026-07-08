@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Detail film dan jadwal tayang di Neo Cinema. Lihat sinopsis, rating, dan pesan tiket." />
+    <title>Detail Film | Neo Cinema</title>
+    <link rel="stylesheet" href="css/token.css" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages/detail.css" />
+  </head>
+  <body>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <nav class="navbar" id="main-nav">
+      <a href="index.html" class="logo">NEO<span>CINEMA</span></a>
+      <div class="nav-link">
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="movies.html">Sedang Tayang</a></li>
+        </ul>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Beranda</a>
+      <a href="movies.html">Sedang Tayang</a>
+    </div>
+
+    <!-- ═══════════════ BANNER BACKDROP ═══════════════ -->
+    <div class="detail-page">
+      <div class="detail-banner">
+        <img id="detail-banner" src="" alt="" />
+      </div>
+
+      <!-- ═══════════════ DETAIL CONTENT ═══════════════ -->
+      <main class="movie-detail-container">
+        <div class="detail-layout">
+
+          <!-- Poster -->
+          <div class="detail-poster">
+            <img id="detail-poster" src="" alt="" />
+          </div>
+
+          <!-- Info -->
+          <div class="detail-info">
+            <h1 id="detail-title">Memuat...</h1>
+
+            <!-- Genre Badges -->
+            <div class="genre-badges" id="detail-genre-badges">
+              <!-- Diisi oleh detail.js -->
+            </div>
+
+            <!-- Meta Tags -->
+            <div class="meta-tags">
+              <span class="rating" id="detail-rating"></span>
+              <span class="duration" id="detail-duration"></span>
+              <span class="year-tag" id="detail-year"></span>
+            </div>
+
+            <!-- Synopsis -->
+            <p id="detail-synopsis" class="text-secondary"></p>
+
+            <!-- Info Cards -->
+            <div class="info-cards">
+              <div class="info-card">
+                <span class="info-label">Sutradara</span>
+                <span class="info-value" id="detail-director">—</span>
+              </div>
+              <div class="info-card">
+                <span class="info-label">Bahasa</span>
+                <span class="info-value" id="detail-language">—</span>
+              </div>
+              <div class="info-card">
+                <span class="info-label">Usia</span>
+                <span class="info-value" id="detail-age">—</span>
+              </div>
+              <div class="info-card">
+                <span class="info-label">Penonton</span>
+                <span class="info-value" id="detail-ratingcount">—</span>
+              </div>
+            </div>
+
+            <!-- Harga -->
+            <div class="price-section">
+              <div class="price-card">
+                <span class="price-type">Regular</span>
+                <span class="price-value" id="detail-price-regular">—</span>
+              </div>
+              <div class="price-card vip">
+                <span class="price-type">VIP</span>
+                <span class="price-value" id="detail-price-vip">—</span>
+              </div>
+            </div>
+
+            <!-- Tombol Booking -->
+            <a id="booking-btn" href="booking.html" class="btn btn-primary btn-large neon-shadow">
+              🎟️ Pesan Tiket Sekarang
+            </a>
+          </div>
+
+        </div>
+
+        <!-- ═══════════════ JADWAL TAYANG ═══════════════ -->
+        <section class="jadwal-section" id="jadwal-section">
+          <h3>📅 Jadwal Tayang Hari Ini</h3>
+          <div class="jadwal-grid" id="jadwal-grid">
+            <!-- Diisi oleh detail.js -->
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">NEO<span>CINEMA</span></div>
+          <p>Pengalaman menonton film era cyberpunk. Teknologi terdepan, kenyamanan maksimal, cerita tak terlupakan.</p>
+        </div>
+        <div class="footer-links">
+          <h4>NAVIGASI</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="movies.html">Sedang Tayang</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>KONTAK</h4>
+          <ul>
+            <li><a href="#">info@neocinema.id</a></li>
+            <li><a href="#">+62 812 3456 7890</a></li>
+            <li><a href="#">Jakarta, Indonesia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Neo Cinema. All rights reserved.</span>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="YouTube">🎬</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ═══════════════ SCRIPTS ═══════════════ -->
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/pages/detail.js"></script>
+  </body>
+</html>
